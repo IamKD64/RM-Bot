@@ -1,0 +1,13 @@
+rm_env/
+irag_env/
+venv/
+.venv/
+
+__pycache__/
+*.pyc
+
+.env
+
+*.sqlite3
+chroma_db/
+outputs/
